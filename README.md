@@ -1,4 +1,11 @@
-# Financial Anomaly Detection System
+[![Open Notebook](https://img.shields.io/badge/Open%20Notebook-blue?logo=github)](notebooks/anomaly_detection.ipynb)
+
+View the full pipeline with charts, evaluation, and flagged results:  
+👉 [anomaly_detection.ipynb](notebooks/anomaly_detection.ipynb)
+
+---
+
+# Financial Anomaly Detection System# Financial Anomaly Detection System
 
 A generalized, unsupervised financial anomaly detection system for accounting transactions derived from ERP systems (Oracle E-Business Suite style).
 

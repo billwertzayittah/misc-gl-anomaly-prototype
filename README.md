@@ -5,7 +5,7 @@ View the full pipeline with charts, evaluation, and flagged results:
 
 ---
 
-# Financial Anomaly Detection System# Financial Anomaly Detection System
+# Financial Anomaly Detection System
 
 A generalized, unsupervised financial anomaly detection system for accounting transactions derived from ERP systems (Oracle E-Business Suite style).
 
